@@ -55,10 +55,15 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 
 <h3> Sprint 3: </h3> 
 
-- Create new Deck
-- masterlist of cards ( + lazy deletion thingie)
-- Your decks, Your cards
-- Deck Endpoints on API side
+- Connect edit, Delete deck endpoints
+- Delete prompt => delete from deck or the entire card? Yes : deleteCardApi, No : deleteCardFromDeckApi
+- Your cards + List of DeckIds to Card
+	- When a deck is deleted, remove that deck id from the card
+	- When the card is deleted, remove the card from all decks in the list
+	- Edited no care
+	- Add to deck is just adding to:
+		- both the card and the deck
+		- The user array
 - Sidebar 
 	- Temporary 'Test' button to load the deck into the Test component, 
 	- Associated Notes
@@ -74,8 +79,8 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 - Testing component
 	- Test with x amount of cards
 	- Use better algo than random?
-- Dashboard (your decks)
-	- Icon for each deck scales based on the number of cards you have? lmao
+- Dashboard
+- New CardFace(s) (eg definitions, formulas and stuff)
 
 
 <h3> Sprint 5-6: </h3>
@@ -87,7 +92,6 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 
 <h3> Sprint 6 and beyond: </h3>
 
-- New CardFace(s) (eg definitions, formulas and stuff)
 - Profile view, viewing others' decks
 	- Tracking profile statistics
 - Better view on different devices (https://www.w3schools.com/css/css3_mediaqueries.asp)
