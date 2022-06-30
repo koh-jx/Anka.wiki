@@ -16,9 +16,6 @@
 			- Masterlist of cards
 			- Masterlist of notes
 			- List of decks, which contain their own list of cards and notes
-			- To Implement 'lazy' deletion
-				- Enable deleting cards/notes from masterlist, but decks will still have the id
-				- Only delete from the deck once its read (and gotten null)
 
 		EACH deck has
 			- id
@@ -29,6 +26,7 @@
 			- id
 			- Front/back title/description
                         - Front/Back CardFace Type (to display different formats)
+                        - List of decks where it appears in
                         - (KIV) #TimesIncorrect : #TimesTested ratio (For flashcard tests)
 
 
@@ -36,7 +34,7 @@
 			- id
 			- Title
                         - Contents
-
+                        - List of decks
 
 Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 - Notes and Cards show the masterlist of the notes/cards respectively.
@@ -66,8 +64,7 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 		- The user array
 - Sidebar 
 	- Temporary 'Test' button to load the deck into the Test component, 
-	- Associated Notes
-	- Save button?
+        - Search/filter/sort
 - Notes
 - Edit sidebar to cater to notes
 - Your notes page
