@@ -1,7 +1,5 @@
 <h1>App and "Sprint" info</h1>
 
-<h2> last updated 26/6/2022 10:38pm </h2>
-
 <hr/>
 
 <h3>General Flow </h2>
