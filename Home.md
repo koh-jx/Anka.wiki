@@ -49,16 +49,16 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 
 <hr/>
 
- <h3>Sprint 3: </h3>
+ <h3>Sprint 3: Decks and Cards </h3>
 
 - Pagination
 - Your cards
-- Refactor: Folder that houses common code
+- Refactor/Cleanup: Folder that houses common code
 	- Types, Enums
 	- Dialog transition?
 
 
- <h3>Sprint 4: </h3>
+ <h3>Sprint 4: Sidebar</h3>
 
 - Sidebar - Temporary 'Test' button to load the deck into the Test component, 
 	    - Associated Notes
@@ -69,7 +69,7 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 	- Use better algo than random?
 
 
- <h3>Sprint 5-6: </h3>
+ <h3>Sprint 5-6: Language Set, UX </h3>
 
 - Create new Language Set
 - Langauge Set endpoints
