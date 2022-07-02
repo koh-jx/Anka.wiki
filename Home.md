@@ -49,36 +49,27 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 
 <hr/>
 
-<h3> Sprint 3: </h3> 
+ <h3>Sprint 3: </h3>
 
-- Connect edit, Delete deck endpoints
-- Delete prompt => delete from deck or the entire card? Yes : deleteCardApi, No : deleteCardFromDeckApi
-- Your cards + List of DeckIds to Card
-	- When a deck is deleted, remove that deck id from the card
-	- When the card is deleted, remove the card from all decks in the list
-	- Edited no care
-	- Add to deck is just adding to:
-		- both the card and the deck
-		- The user array
-- Sidebar 
-	- Temporary 'Test' button to load the deck into the Test component, 
-        - Search/filter/sort
-- Notes
-- Edit sidebar to cater to notes
-- Your notes page
+- Pagination
+- Your cards
+- Refactor: Folder that houses common code
+	- Types, Enums
+	- Dialog transition?
 
 
+ <h3>Sprint 4: </h3>
 
-<h3> Sprint 4: </h3>
-
+- Sidebar - Temporary 'Test' button to load the deck into the Test component, 
+	    - Associated Notes
+	    - Save button?
+- Notes, edit sidebar to cater to notes, Your notes
 - Testing component
 	- Test with x amount of cards
 	- Use better algo than random?
-- Dashboard
-- New CardFace(s) (eg definitions, formulas and stuff)
 
 
-<h3> Sprint 5-6: </h3>
+ <h3>Sprint 5-6: </h3>
 
 - Create new Language Set
 - Langauge Set endpoints
