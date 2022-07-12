@@ -49,14 +49,11 @@ Each pack has 3 main pages: "My decks", "My Notes" and "My Cards"
 
 <hr/>
 
- <h3>Sprint 3: Decks and Cards </h3>
+ <h3>Sprint 3: Decks and Cards [Completed, backlog] </h3>
 
-- Pagination
-- Your cards
-- Refactor/Cleanup: Folder that houses common code
-	- Types, Enums
-	- Dialog transition?
-
+- Overflow in deck (cards also but need wrap)
+- Delete all cards in deck? Dialog
+- Make deckManager a flippable card when u turn the page LOL
 
  <h3>Sprint 4: Sidebar</h3>
 
